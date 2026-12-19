@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 110" width="150" height="110">
+  <defs>
+    <filter id="ds" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#46225f" flood-opacity="0.26"/>
+    </filter>
+  </defs>
+  <g filter="url(#ds)">
+    <!-- White die cut -->
+    <g fill="#ffffff" stroke="#ffffff" stroke-width="14" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M75 45 C48 16, 16 20, 18 52 C20 76, 52 74, 75 55 Z"/>
+      <path d="M75 45 C102 16, 134 20, 132 52 C130 76, 98 74, 75 55 Z"/>
+      <path d="M68 58 L46 94 L62 88 L68 98 L75 64 Z"/>
+      <path d="M82 58 L104 94 L88 88 L82 98 L75 64 Z"/>
+      <ellipse cx="75" cy="50" rx="13" ry="11"/>
+    </g>
+    <!-- Tails -->
+    <path d="M68 58 L46 94 L62 88 L68 98 L75 64 Z" fill="#cb6ce6" stroke="#4f226d" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M82 58 L104 94 L88 88 L82 98 L75 64 Z" fill="#cb6ce6" stroke="#4f226d" stroke-width="3" stroke-linejoin="round"/>
+    <!-- Left loop -->
+    <path d="M75 45 C48 14, 15 18, 18 52 C21 78, 52 75, 75 55 Z" fill="#ff94cc" stroke="#4f226d" stroke-width="3.2" stroke-linejoin="round"/>
+    <path d="M62 49 C46 38, 32 42, 33 54 C34 62, 48 61, 62 53 Z" fill="#ffc4e3"/>
+    <!-- Right loop -->
+    <path d="M75 45 C102 14, 135 18, 132 52 C129 78, 98 75, 75 55 Z" fill="#ff94cc" stroke="#4f226d" stroke-width="3.2" stroke-linejoin="round"/>
+    <path d="M88 49 C104 38, 118 42, 117 54 C116 62, 102 61, 88 53 Z" fill="#ffc4e3"/>
+    <!-- Knot -->
+    <ellipse cx="75" cy="50" rx="13" ry="11" fill="#cb6ce6" stroke="#4f226d" stroke-width="3.2"/>
+    <circle cx="71" cy="46" r="3" fill="#ffffff" opacity="0.8"/>
+  </g>
+</svg>

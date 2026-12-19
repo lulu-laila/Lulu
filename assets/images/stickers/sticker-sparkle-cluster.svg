@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 130" width="130" height="130">
+  <defs>
+    <filter id="ds" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#46225f" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <g filter="url(#ds)">
+    <!-- Big 4-point star -->
+    <path d="M56 14 Q58 46 92 52 Q58 58 56 90 Q54 58 20 52 Q54 46 56 14Z" fill="#ffd9f0" stroke="#ffffff" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M56 14 Q58 46 92 52 Q58 58 56 90 Q54 58 20 52 Q54 46 56 14Z" fill="#cb6ce6" stroke="#4f226d" stroke-width="3.2" stroke-linejoin="round"/>
+    <circle cx="56" cy="52" r="7" fill="#ffffff"/>
+    <!-- Small cyan star -->
+    <path d="M98 70 Q99 86 114 88 Q99 90 98 106 Q97 90 82 88 Q97 86 98 70Z" fill="#7ee4f7" stroke="#ffffff" stroke-width="8" stroke-linejoin="round"/>
+    <path d="M98 70 Q99 86 114 88 Q99 90 98 106 Q97 90 82 88 Q97 86 98 70Z" fill="#7ee4f7" stroke="#4f226d" stroke-width="2.6" stroke-linejoin="round"/>
+    <!-- Mini pink star -->
+    <path d="M96 18 Q97 29 108 30 Q97 31 96 42 Q95 31 84 30 Q95 29 96 18Z" fill="#ff94cc" stroke="#ffffff" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M96 18 Q97 29 108 30 Q97 31 96 42 Q95 31 84 30 Q95 29 96 18Z" fill="#ff94cc" stroke="#4f226d" stroke-width="2.2" stroke-linejoin="round"/>
+    <!-- Tiny yellow dot star -->
+    <circle cx="28" cy="96" r="8" fill="#ffe680" stroke="#ffffff" stroke-width="6"/>
+    <circle cx="28" cy="96" r="7" fill="#ffe680" stroke="#4f226d" stroke-width="2.2"/>
+  </g>
+</svg>

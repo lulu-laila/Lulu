@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <filter id="ds" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#46225f" flood-opacity="0.24"/>
+    </filter>
+  </defs>
+  <g filter="url(#ds)" transform="translate(60,60)">
+    <g fill="#ffffff" stroke="#ffffff" stroke-width="11" stroke-linejoin="round">
+      <path d="M0 -8 C-14 -24, -18 -46, -4 -48 L0 -42 L4 -48 C18 -46, 14 -24, 0 -8Z"/>
+      <path d="M0 -8 C-14 -24, -18 -46, -4 -48 L0 -42 L4 -48 C18 -46, 14 -24, 0 -8Z" transform="rotate(72)"/>
+      <path d="M0 -8 C-14 -24, -18 -46, -4 -48 L0 -42 L4 -48 C18 -46, 14 -24, 0 -8Z" transform="rotate(144)"/>
+      <path d="M0 -8 C-14 -24, -18 -46, -4 -48 L0 -42 L4 -48 C18 -46, 14 -24, 0 -8Z" transform="rotate(216)"/>
+      <path d="M0 -8 C-14 -24, -18 -46, -4 -48 L0 -42 L4 -48 C18 -46, 14 -24, 0 -8Z" transform="rotate(288)"/>
+    </g>
+    <g fill="#ffb7dd" stroke="#4f226d" stroke-width="2.6" stroke-linejoin="round">
+      <path d="M0 -4 C-15 -22, -19 -46, -4 -48 L0 -41 L4 -48 C19 -46, 15 -22, 0 -4Z"/>
+      <path d="M0 -4 C-15 -22, -19 -46, -4 -48 L0 -41 L4 -48 C19 -46, 15 -22, 0 -4Z" transform="rotate(72)"/>
+      <path d="M0 -4 C-15 -22, -19 -46, -4 -48 L0 -41 L4 -48 C19 -46, 15 -22, 0 -4Z" transform="rotate(144)"/>
+      <path d="M0 -4 C-15 -22, -19 -46, -4 -48 L0 -41 L4 -48 C19 -46, 15 -22, 0 -4Z" transform="rotate(216)"/>
+      <path d="M0 -4 C-15 -22, -19 -46, -4 -48 L0 -41 L4 -48 C19 -46, 15 -22, 0 -4Z" transform="rotate(288)"/>
+    </g>
+    <circle cx="0" cy="0" r="10" fill="#ffe680" stroke="#4f226d" stroke-width="2.2"/>
+    <circle cx="-3" cy="-3" r="2.2" fill="#ff94cc"/>
+    <circle cx="3.5" cy="-2" r="1.8" fill="#ff94cc"/>
+    <circle cx="0" cy="3.5" r="2" fill="#ff94cc"/>
+  </g>
+</svg>
