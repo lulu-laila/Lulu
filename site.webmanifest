@@ -1,0 +1,21 @@
+{
+  "name": "LULU — Laila Mohammed",
+  "short_name": "LULU",
+  "description": "تطوير صفحات الويب والمواقع واستضافتها — Laila Mohammed (Lulu) بالتعاون مع FA5",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#110a1c",
+  "theme_color": "#cb6ce6",
+  "icons": [
+    {
+      "src": "assets/images/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/images/lulu-logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
